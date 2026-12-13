@@ -1,1 +1,0 @@
-# BioChirp MCP server package.
